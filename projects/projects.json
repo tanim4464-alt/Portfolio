@@ -1,24 +1,24 @@
 [
   {
     "id": "01",
-    "title": "Multi Signal Database",
-    "icon": "fas fa-database",
-    "eventBadge": "RUET TechnoFair",
+    "title": "Wireless Non-Invasive Blood Glucose Monitoring System",
+    "icon": "fas fa-heartbeat",
+    "eventBadge": "RUET Capstone Project",
     "year": "2025",
-    "submissionInfo": "RUET TechnoFair & Research Showcase",
-    "description": "A deep-learning powered embedded software designed to analyze multi-channel ECG signals, automatically detecting arrhythmias with high precision using PyTorch framework.",
-    "tags": ["Python", "PyTorch", "Signal Processing"],
+    "submissionInfo": "RUET Capstone Project, Dept. of EEE, RUET",
+    "description": "Built a low-cost wireless system to estimate blood glucose levels from PPG signals with real-time cross-platform visualization across PC and mobile devices.",
+    "tags": ["Microcontroller", "MAX30102", "Bluetooth Module", "JavaScript"],
     "image": ""
   },
   {
     "id": "02",
-    "title": "Iontophoresis",
+    "title": "Iontophoresis Device for Hyperhidrosis Treatment",
     "icon": "fas fa-bolt",
-    "eventBadge": "RUET Capstone",
+    "eventBadge": "RUET Project 1",
     "year": "2024",
-    "submissionInfo": "RUET Capstone 1, Dept. of EEE, RUET",
-    "description": "An automated and safe medical device designed for non-invasive transdermal drug delivery using iontophoresis technique with precision control.",
-    "tags": ["Embedded Systems", "Circuit Design", "Medical Device"],
+    "submissionInfo": "RUET Project 1, Dept. of EEE, RUET",
+    "description": "Designed an automated, safe medical device for non-invasive treatment of hyperhidrosis (excessive sweating).",
+    "tags": ["Embedded Systems", "Circuit Design", "Medical Device", "Hyperhidrosis Therapy"],
     "image": ""
   }
 ]
