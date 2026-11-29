@@ -1,25 +1,57 @@
 [
   {
     "id": "01",
+    "title": "Signal Processing & Machine Learning (SPML) Lab, RUET",
+    "icon": "fas fa-brain",
+    "eventBadge": "Rajshahi, Bangladesh",
+    "year": "2024 – Present",
+    "duration": "Research Assistant (Sep 2026 – Present) | Undergrad Thesis Researcher (Sep 2024 – Aug 2026)",
+    "description": "Leading research on multimodal biomedical signal processing (ECG, PPG, and GSR) using Shimmer wearable sensors, lightweight deep learning architectures, knowledge distillation, and embedded edge-AI deployment. Previously conducted undergraduate thesis research on non-invasive blood glucose monitoring and bundle branch block detection.",
+    "tags": ["Biomedical Signal Processing", "Deep Learning", "Edge AI", "Shimmer Sensors"],
+    "image": ""
+  },
+  {
+    "id": "02",
+    "title": "ResearchBuddy AI Lab",
+    "icon": "fas fa-laptop-code",
+    "eventBadge": "Remote / CUET, Bangladesh",
+    "year": "2025",
+    "duration": "June 2025 – December 2025",
+    "description": "Worked as a Researcher exploring hybrid machine learning ensembles, self-supervised learning (SSL), and large language models (LLMs) for cardiovascular disease prediction, resulting in peer-reviewed IEEE conference publications.",
+    "tags": ["Large Language Models", "Self-Supervised Learning", "Ensemble Learning", "Healthcare AI"],
+    "image": ""
+  },
+  {
+    "id": "03",
     "title": "Siliconova Ltd.",
     "icon": "fas fa-microchip",
-    "eventBadge": "Mirpur, Dhaka, bangladesh",
+    "eventBadge": "Mirpur, Dhaka, Bangladesh",
     "year": "2025",
     "duration": "March 02, 2025 – March 07, 2025",
     "description": "Completed a professional industrial attachment focusing on core VLSI design, semiconductor chip manufacturing workflows, and micro-architecture fundamentals. Hands-on exploration included processor building concepts and hardware simulation pipelines.",
     "tags": ["VLSI Design", "Chip Architecture", "Hardware Simulation"],
     "image": "attachment/siliconova.png"
   },
-
   {
-    "id": "02",
-    "title": "Energypack Engineering Ltd.",
+    "id": "04",
+    "title": "Energypac Engineering Ltd.",
     "icon": "fas fa-bolt",
     "eventBadge": "Bogura, Bangladesh",
     "year": "2023",
     "duration": "December 13, 2023",
-    "description": "Participated in an industrial tour at Energypack Engineering Ltd. in Bogura, Bangladesh. Observed manufacturing, assembly, and testing processes of electrical power equipment, including power transformers (transformer), busbars (busbar), and substation components.",
+    "description": "Participated in an industrial tour at Energypac Engineering Ltd. in Bogura, Bangladesh. Observed manufacturing, assembly, and testing processes of electrical power equipment, including power transformers, busbars, and substation components.",
     "tags": ["Power Systems", "Transformer Manufacturing", "Substation Equipment", "Industrial Tour"],
+    "image": ""
+  },
+  {
+    "id": "05",
+    "title": "Udvash Academic & Admission Care",
+    "icon": "fas fa-chalkboard-teacher",
+    "eventBadge": "Rajshahi, Bangladesh",
+    "year": "2022 – 2023",
+    "duration": "March 2022 – December 2023",
+    "description": "Served as an Academic Evaluator and Tutor, grading engineering admission exam scripts and mentoring students on complex mathematics and physics concepts.",
+    "tags": ["Academic Mentoring", "Script Evaluation", "Teaching"],
     "image": ""
   }
 ]
