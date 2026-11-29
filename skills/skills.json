@@ -4,7 +4,7 @@
     "category": "Programming Languages",
     "icon": "fas fa-code",
     "cardClass": "skill-card",
-    "items": ["Python", "Matlab", "C", "C++", "html"]
+    "items": ["Python", "MATLAB", "C", "C++", "HTML"]
   },
   {
     "type": "tags",
@@ -25,7 +25,7 @@
     "category": "Hardware Platforms",
     "icon": "fas fa-microchip",
     "cardClass": "skill-card",
-    "items": ["Shimmer ECG PPG GRE Unit", "Arduino", "Multi Sensors"]
+    "items": ["Shimmer ECG PPG GSR Unit", "Arduino", "Multi Sensors"]
   },
   {
     "type": "tags",
