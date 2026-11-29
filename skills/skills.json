@@ -34,15 +34,18 @@
     "cardClass": "skill-card",
     "items": ["Canva", "LaTeX", "MS Word"]
   },
-  {
-    "type": "list",
+{
+    "type": "tags",
     "category": "Research & Leadership",
     "icon": "fas fa-user-tie",
     "cardClass": "skill-card accent-card",
     "items": [
-      { "icon": "fas fa-star", "text": "1st Author: 3 Conferences" },
-      { "icon": "fas fa-star", "text": "1st Author: 1 Journals" },
-      { "icon": "fas fa-chalkboard-teacher", "text": "Attended 3 Conferences" }
+      "Experimental Design",
+      "Data Collection",
+      "Scientific Writing",
+      "Presentation",
+      "Team Collaboration",
+      "Peer Mentoring"
     ]
   }
 ]
