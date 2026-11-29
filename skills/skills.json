@@ -40,12 +40,10 @@
     "icon": "fas fa-user-tie",
     "cardClass": "skill-card accent-card",
     "items": [
-      "Experimental Design",
       "Data Collection",
       "Scientific Writing",
       "Presentation",
-      "Team Collaboration",
-      "Peer Mentoring"
+      "Team Collaboration"
     ]
   }
 ]
