@@ -43,29 +43,6 @@
   {
     "type": "conference",
     "paperTypeLabel": "Conference Paper",
-    "title": "Cross-Group Meta-Ensemble Learning for Heart Disease Classification Using ML, DL, SSL, and Biomedical PLMs Models",
-    "authorPosition": "1st",
-    "library": "IEEE",
-    "authors": [
-      { "name": "Tanim Ahmmod", "isPrimary": true, "isCoFirst": false },
-      { "name": "Md. Tahsin Amin", "isPrimary": false, "isCoFirst": false },
-      { "name": "Zannatul Ferdus", "isPrimary": false, "isCoFirst": false },
-      { "name": "Talukder Naemul Hasan Naem", "isPrimary": false, "isCoFirst": false },
-      { "name": "Ehsanul Ferdous", "isPrimary": false, "isCoFirst": false },
-      { "name": "Md. Mobassir Tajwear", "isPrimary": false, "isCoFirst": false }
-    ],
-    "status": "accepted",
-    "statusText": "Accepted",
-    "venue": "IEEE SPICSCON 2026",
-    "year": "2026",
-    "image": "papers/cross_meta_model.png",
-    "description": "Proposes a three-stage hierarchical cross-data ensemble framework combining ML, DL, SSL, and biomedical PLMs for accurate cardiovascular disease prediction.",
-    "keywords": ["Ensemble Learning", "Heart Disease", "Biomedical PLMs", "Deep Learning"],
-    "links": []
-  },
-  {
-    "type": "conference",
-    "paperTypeLabel": "Conference Paper",
     "title": "Point-Supervised Cross-Conditioned Cascade Framework for Explainable Joint Tumor and Modality Classification in Brain MRI",
     "authorPosition": "2nd",
     "library": "IEEE",
@@ -100,6 +77,29 @@
     "image": "",
     "description": "Proposes an empirical driven machine learning (EDML) model integrating novel sonic and P-wave velocity features with Bayesian optimization to predict Uniaxial Compressive Strength (UCS) in the Bengal Basin.",
     "keywords": ["Machine Learning", "Bayesian Optimization", "Geomechanics", "Bengal Basin"],
+    "links": []
+  },
+  {
+    "type": "conference",
+    "paperTypeLabel": "Conference Paper",
+    "title": "Cross-Group Meta-Ensemble Learning for Heart Disease Classification Using ML, DL, SSL, and Biomedical PLMs Models",
+    "authorPosition": "Co-1st",
+    "library": "IEEE",
+    "authors": [
+      { "name": "Tanim Ahmmod", "isPrimary": true, "isCoFirst": true },
+      { "name": "Md. Tahsin Amin", "isPrimary": false, "isCoFirst": true },
+      { "name": "Zannatul Ferdus", "isPrimary": false, "isCoFirst": false },
+      { "name": "Talukder Naemul Hasan Naem", "isPrimary": false, "isCoFirst": false },
+      { "name": "Ehsanul Ferdous", "isPrimary": false, "isCoFirst": false },
+      { "name": "Md. Mobassir Tajwear", "isPrimary": false, "isCoFirst": false }
+    ],
+    "status": "accepted",
+    "statusText": "Accepted",
+    "venue": "IEEE SPICSCON 2026",
+    "year": "2026",
+    "image": "papers/cross_meta_model.png",
+    "description": "Proposes a three-stage hierarchical cross-data ensemble framework combining ML, DL, SSL, and biomedical PLMs for accurate cardiovascular disease prediction.",
+    "keywords": ["Ensemble Learning", "Heart Disease", "Biomedical PLMs", "Deep Learning"],
     "links": []
   },
   {
